@@ -1,0 +1,63 @@
+{
+  "name": "Utilities",
+  "description": "Tools, commands, chat, ranks and everything useful",
+  "plugins": {
+    "PrimeBox_v2": {
+      "name": "Prime Box",
+      "description": "Huge tools mod: spawn, skins, ranks, Chat V2, automated flight, 600+ commands",
+      "external_url": "",
+      "authors": [
+        {
+          "name": "ByDafuqBoom7",
+          "discord": "https://discord.gg/TQg2jf2H3"
+        }
+      ],
+      "versions": {
+        "2.3": {
+          "api_version": 9,
+          "released_on": "06-12-2026",
+          "md5sum": "6c46ed9865068a46ddc17ccd96170450",
+          "size": 282937
+        }
+      }
+    },
+    "PrimeWelcome": {
+      "name": "Prime Welcome",
+      "description": "Tiny example plugin - a welcome message",
+      "external_url": "",
+      "authors": [
+        {
+          "name": "ByDafuqBoom7",
+          "discord": "https://discord.gg/TQg2jf2H3"
+        }
+      ],
+      "versions": {
+        "1.0": {
+          "api_version": 9,
+          "released_on": "06-12-2026",
+          "md5sum": "fa85af0accd098de5f88caa8e1c03897",
+          "size": 494
+        }
+      }
+    },
+    "UltraCmd": {
+      "name": "UltraCmd",
+      "description": "Every command + rank ladder, blue replies, MEMBER tags, register your pb-ID",
+      "external_url": "",
+      "authors": [
+        {
+          "name": "ByDafuqBoom7",
+          "discord": "https://discord.gg/TQg2jf2H3"
+        }
+      ],
+      "versions": {
+        "2.0": {
+          "api_version": 9,
+          "released_on": "06-12-2026",
+          "md5sum": "005c346788d08c1e143ee99d2f520df7",
+          "size": 297618
+        }
+      }
+    }
+  }
+}
