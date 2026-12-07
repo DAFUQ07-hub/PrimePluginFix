@@ -1,0 +1,15 @@
+{
+  "name": "PrimePlugin",
+  "versions": {
+    "2.2": {
+      "api_version": 9,
+      "released_on": "06-12-2026",
+      "md5sum": "297b5e3e26b1c4f96553ce14bd187292"
+    },
+    "2.3": {
+      "api_version": 9,
+      "released_on": "07-12-2026",
+      "md5sum": "d61370575d92feb5e4ee62a1e296bca8"
+    }
+  }
+}
